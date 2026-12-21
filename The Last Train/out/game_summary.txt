@@ -1,0 +1,15 @@
+THE LAST TRAIN - FINAL SESSION REPORT
+Result: DEFEAT / INCOMPLETE
+Final score: 0
+Energy: 100
+Time: 50
+Room: F1-R1
+Master Key: 0
+Clues 4,2,7: 0,0,0
+Cabinet unlocked: 0
+Train Key: 0
+Passenger rescued: 0
+Cat rescued: 0
+Fuse installed: 0
+Lift Pass: 0
+Train boarded: 0
